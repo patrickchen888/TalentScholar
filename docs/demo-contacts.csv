@@ -1,0 +1,9 @@
+﻿姓名,公司,职位,工作邮箱,备用邮箱
+示例甲,星河研究院,推理系统工程师,alpha@trial.invalid,alpha2@trial.invalid
+示例乙,星河研究院,训练平台研究员,beta@trial.invalid,
+示例丙,示范大学,博士研究生,gamma@trial.invalid,
+示例丁,样例科技,系统工程师,delta@trial.invalid,
+示例甲,星河研究院,推理系统工程师,ALPHA@trial.invalid,
+示例戊,,模型工程师,shared@trial.invalid,
+示例己,,,shared@trial.invalid,
+示例庚,,,无,

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc>
+<titleStmt><title>Fictional Systems Paper for Local Testing</title></titleStmt>
+<sourceDesc><biblStruct><analytic><title>Fictional Systems Paper for Local Testing</title>
+<author><persName><forename>Ada</forename><surname>Demo</surname></persName>
+<email>ada.demo@trial.invalid</email><affiliation><orgName type="institution">Synthetic Systems Lab</orgName></affiliation></author>
+<author><persName><forename>Ben</forename><surname>Sample</surname></persName><email>ben.sample@trial.invalid</email></author>
+<author><persName><forename>Missing</forename><surname>Mailbox</surname></persName></author>
+</analytic></biblStruct></sourceDesc></fileDesc></teiHeader></TEI>
