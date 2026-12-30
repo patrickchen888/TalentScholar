@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "TalentScholar · 公开档案摘录",
+  "version": "0.8.0",
+  "description": "点击后读取当前公开作者页，预览并复制来源卡。",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "icons": {
+    "192": "icon.png"
+  },
+  "action": {
+    "default_popup": "card.html",
+    "default_icon": "icon.png"
+  }
+}
