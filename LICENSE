@@ -1,0 +1,218 @@
+Talent Scholar Community License 1.0 (TSCL-1.0)
+TalentScholar | https://github.com/patrickchen888/TalentScholar
+中文为准 · English translation follows
+
+重要提示
+个人可免费独立用于职业工作并获得招聘佣金。组织使用、团队协作部署和软件商业化
+须事先另获书面授权。社区可按第 3 条免费分享源码及改进。请特别阅读第 2 至 4 条
+的许可边界及第 7 至 8 条的终止和责任条款。可在采用前向维护者咨询。
+
+1. 适用范围
+
+“许可方”指各自有权许可相关内容的权利人。“软件”指明确随本许可提供的
+TalentScholar 原创程序、文档及依第 3 条发布的相应修改。各许可方只就自己有权
+许可的部分授予下列权利，并保留未明示授予的权利。行使仅由本许可授予的权利时，
+你同意遵守本许可。如不同意，请勿行使这些权利。
+
+第三方代码、依赖、模型、素材和服务适用各自条款，参见 THIRD_PARTY.md。本许可
+不改变其许可或限制其单独使用。依法无须许可的行为以及托管平台条款独立授予的
+权利（例如 GitHub 站内查看和 fork）不受影响。
+
+2. 个人免费使用
+
+在遵守本许可的条件下，各许可方授予自然人全球、非独占、免费的许可，可在个人
+自行控制的设备上为自己下载、复制、备份、安装、运行、学习、研究、翻译和修改
+软件。私人修改无需发布。允许使用本人独立管理的账号和资源进行个人职业工作，
+包括独立提供招聘服务、交付寻访成果并获取工资、服务费或佣金。
+
+任职、个人取得报酬或同事各自独立选用软件，本身不构成组织使用。向客户提供个人
+完成的工作成果可以适用本条，向客户提供软件功能或使用权限适用第 4 条。
+
+3. 社区共享
+
+自然人可为非商业社区交流免费 fork、提交补丁或拉取请求，并以源码形式复制、
+发布、通过网络传播原版或修改版。分享时须同时满足以下条件。
+
+(a) 附上本许可全文，保留原有署名、版权、许可、来源和第三方声明。
+(b) 标明修改者、修改日期和主要变更，不得冒充官方发行版或暗示获得背书。
+(c) 对所分享的受本许可约束的部分及其修改沿用本版本许可，不得增加限制。
+    每位接收者直接从各相关许可方获得许可。补丁可通过明确引用本仓库的本版本
+    许可满足随附许可的要求。
+
+贡献者保留自己贡献的权利。除非另有书面约定，主动向本项目提交并明确供合入的
+原创贡献也按本许可提供。提交不转让著作权，也不自动授权他人另行商业许可该贡献。
+请只提交有权提供的内容，另行标明第三方部分及其条款。
+
+4. 须事先取得单独书面授权的用途
+
+下列用途不在免费许可范围内，须先取得有权覆盖拟议用途的相关权利人的书面授权。
+
+(a) 公司、机构或团队组织、出资或管理的使用，包括指定员工使用、统一采购或报销
+    软件运行资源、集中部署、管理员管控、共享账号或实习生工作区、多人共用寻访
+    数据池、接入组织 CRM、协同执行触达任务。即使只有一人试用、内部免费、使用
+    私人电脑或拆分多个个人账号，仍按实际安排判断。
+(b) 出售、出租、转售、换牌分发、收费代装或托管软件，将软件捆绑在付费课程或
+    产品内，或将其功能作为商业产品的一部分提供。
+(c) 向他人开放软件功能，包括共享服务器、在线软件服务（SaaS）或 API，无论收费
+    与否。本人调用外部服务自用不属于此情形。
+
+除第 3 条允许的共享外，分发软件（包括安装包）也须另获授权。任何雇主、客户或
+合作方均不自动获得例外。单独授权可以免费或收费，仅按其明示范围生效。
+
+5. 数据与使用责任
+
+本许可不主张你的输入、独立工作成果或输出的权利。输出中包含的软件仍适用本许可。
+本许可不授予获取、披露或利用他人数据的权利。请遵守适用法律和服务条款，核实
+数据处理权限、联系方式及拒联要求。不得用软件未经授权访问系统、违规采集个人
+信息或发送垃圾信息。
+
+6. 名称与标识
+
+可以如实标明来源和描述兼容性。未授予商标或标识许可，不得使他人误认为修改版、
+服务或运营者与原项目存在官方关系。依法享有的权利不受影响。
+
+7. 期限与终止
+
+在相应权利有效期内，遵守本许可即可持续行使所授权利。后续版本的条款不会自动
+替换已取得版本的许可。超出范围的行为从未获本许可授权，应立即停止。违反许可
+条件时，相关许可方可书面要求纠正。收到通知后 30 日内仍未纠正的，该许可方授予
+你的权利终止。终止后须停止依赖该授权的行为，不影响已合规取得许可的其他接收者
+或依法承担的责任。
+
+8. 重要提示：保证与责任
+
+软件按现状提供。在适用法律允许的范围内，许可方不保证软件适合特定目的、检索
+准确、邮件送达或数据可恢复，也不承担因使用软件导致的间接损失或预期利润损失。
+请自行核验结果并备份。本条不排除或限制依法不得排除或限制的责任，包括造成人身
+损害以及因故意或重大过失造成对方财产损失的责任。
+
+9. 解释
+
+个别条款无效不影响其余可独立适用的条款。在法律允许的范围内，中英文有差异时
+以中文为准。项目说明及示例仅作指引，不扩大或缩减本许可。
+
+------------------------------------------------------------------------
+Talent Scholar Community License 1.0 (TSCL-1.0) — English translation
+
+IMPORTANT NOTICE
+Individuals may work independently for free and earn recruitment commissions.
+Organizational use, team deployment and commercialization of the software
+require separate prior written authorization. Section 3 permits free community
+source sharing. Read the limits in Sections 2–4 and the termination and
+liability terms in Sections 7–8. Ask the maintainer for clarification before use.
+
+1. Scope
+
+Each "Licensor" is a rights holder authorized to license the relevant material.
+"Software" means original TalentScholar programs and documentation expressly
+provided under this license and corresponding modifications shared under
+Section 3. Each Licensor grants only rights they control and reserves rights
+not expressly granted. Exercising rights available solely under this license
+means you accept its conditions. If you disagree, do not exercise those rights.
+
+Third-party code, dependencies, models, assets and services retain their own
+terms. See THIRD_PARTY.md. This license does not change those terms or restrict
+independent use of those materials. Acts permitted by law without permission
+and rights independently granted under hosting platform terms, such as
+viewing and forking on GitHub, remain unaffected.
+
+2. Free individual use
+
+Subject to these terms, each Licensor grants natural persons a worldwide,
+nonexclusive, royalty-free license to download, copy, back up, install, run,
+study, research, translate and modify the Software for themselves on devices
+they personally control. Private changes need not be published. Individuals
+may use independently managed personal accounts and resources for their own
+professional work, including independent recruiting, delivering research
+results and earning wages, fees or commissions.
+
+Employment, personal earnings or coworkers independently choosing the same
+tool do not by themselves constitute organizational use. Delivering the results
+of your own work to clients can qualify here. Giving clients access to the
+Software or its functionality falls under Section 4.
+
+3. Community sharing
+
+For noncommercial community exchange, individuals may fork, submit patches or
+pull requests, copy, publish and distribute original or modified source code
+online or otherwise, free of charge, subject to all of these conditions.
+
+(a) Include this license in full and retain attribution, copyright, license,
+    provenance and third-party notices.
+(b) Identify who made changes, their dates and the main changes. Do not claim
+    official status or imply endorsement.
+(c) Keep this version of the license on covered portions and modifications
+    you share, without extra restrictions. Each recipient receives rights
+    directly from the relevant Licensors. A patch may meet the license-copy
+    requirement by explicitly referencing this version in this repository.
+
+Contributors retain rights to their contributions. Unless otherwise agreed in
+writing, original contributions intentionally submitted to this project for
+inclusion are offered on these same terms. Submission does not transfer
+copyright or automatically authorize separate commercial licensing of the
+contribution. Submit only material you may provide and identify third-party
+portions and their terms separately.
+
+4. Uses requiring separate prior written authorization
+
+The following uses require prior written permission from the relevant rights
+holders with authority to cover the proposed use.
+
+(a) Use organized, funded or managed by a business, institution or team.
+    Examples include mandated use, centrally purchasing or reimbursing
+    operating resources, centralized deployment or administration, sharing
+    accounts or assistant workspaces, pooling sourcing data, integrating an
+    organizational CRM or running coordinated outreach. Actual arrangements
+    govern even for a single evaluator, free internal use, personal devices
+    or multiple individual accounts.
+(b) Selling, renting, reselling, rebranding for distribution, installing for
+    a fee or commercially hosting the Software, bundling it in paid courses
+    or products, or offering its features in a commercial product.
+(c) Providing others with access to Software functionality, including via
+    shared servers, SaaS or APIs, even free of charge. Calling external
+    services for your own use does not fall under this provision.
+
+Distribution, including installers, requires separate authorization except
+as permitted under Section 3. Employers, clients and partners have no automatic
+exception. Separate permission can be free or paid and applies only as stated.
+
+5. Data and responsible use
+
+This license claims no rights to your inputs, independent work products or
+outputs. Software included in an output remains covered. This license gives
+no right to obtain, disclose or exploit anyone else's data. Comply with
+applicable law and service terms, check data permissions and contact details,
+and respect opt-outs. Do not use the Software for unauthorized system access,
+unlawful collection of personal information or spam.
+
+6. Names and marks
+
+Truthful attribution and compatibility descriptions are permitted. No trademark
+or logo license is granted. Do not imply an official affiliation for a modified
+version, service or operator. Statutory rights remain unaffected.
+
+7. Duration and termination
+
+Granted rights continue for the duration of the relevant rights while you
+comply. Later terms do not automatically replace this license for copies already
+received. Out-of-scope conduct was never authorized and must stop immediately.
+For a breach, the affected Licensor may request correction in writing. If the
+breach remains uncured 30 days after receipt, your rights from that Licensor
+terminate. Stop activities relying on the terminated grant. Termination does
+not affect other recipients who obtained rights in compliance or liability
+under applicable law.
+
+8. IMPORTANT NOTICE — Warranty and liability
+
+The Software is provided as is. To the extent permitted by applicable law,
+Licensors do not warrant fitness for a particular purpose, accuracy of results,
+email delivery or data recovery, and disclaim liability for indirect losses or
+lost profits from use. Verify results and maintain backups. Nothing excludes
+or limits nonwaivable liability, including liability for personal injury or
+property loss caused by intent or gross negligence.
+
+9. Interpretation
+
+If a provision is invalid, remaining independently applicable provisions stand.
+To the extent permitted by law, the Chinese text controls in case of differences.
+Project summaries and examples are guidance only and do not change this license.

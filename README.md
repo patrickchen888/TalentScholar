@@ -1,10 +1,13 @@
 # TalentScholar
 
-**面向技术招聘的本地 AI 寻访助手** · [English](README.en.md) · [离线演练](docs/TRIAL.md) · [隐私与安全](SECURITY.md) · [参与开发](CONTRIBUTING.md)
+**面向技术招聘的本地 AI 寻访助手** · [English](README.en.md) · [离线演练](docs/TRIAL.md) · [数据使用](PRIVACY.md) · [安全说明](SECURITY.md) · [参与开发](CONTRIBUTING.md)
 
 TalentScholar helps technical recruiters trace engineering work back to public evidence, review contacts, and manage follow-ups in a local workspace.
 
 例如，想了解某位工程师是否真正做过 KV Cache 优化，可以从一篇论文或一个合并的 PR 出发，查看作者、机构和原始出处，核对实际贡献，再决定是否联系。
+
+> **[Talent Scholar Community License 1.0](LICENSE) · 源码可见**
+> 个人可免费独立用于职业寻访并收取佣金，也可按第 3 条免费分享社区源码。**组织安排的试用、团队部署、软件商业化和对外提供服务须事先另获书面授权。** 请在安装前阅读[适用示例与授权方式](COMMERCIAL.md)及许可第 7、8 条的终止和责任说明。
 
 ## 可以做什么
 
@@ -66,4 +69,6 @@ python3 -m venv .venv
 
 ## 开发和许可
 
-查看 [开发指南](CONTRIBUTING.md)、[安全说明](SECURITY.md) 和 [第三方说明](THIRD_PARTY.md)。项目原创代码的许可待确认。
+[社区许可全文（中英双语）](LICENSE) · [团队与商业授权](COMMERCIAL.md) · [开发指南](CONTRIBUTING.md) · [第三方声明](THIRD_PARTY.md) · [名称与标识](TRADEMARK.md)
+
+原项目采用自定义源码可见许可，不符合 OSI 的开源定义。第三方组件保留各自许可。

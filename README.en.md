@@ -4,6 +4,9 @@
 
 TalentScholar is a local-first research and outreach workspace for technical recruiters. Follow public papers and code contributions back to their sources, review author identity and contact evidence, and keep separate searches alongside a persistent coaching conversation.
 
+> **[Talent Scholar Community License 1.0](LICENSE) · Source available**
+> Individuals may independently recruit for pay and share community source under Section 3 for free. **Organization-directed trials, team deployments, software commercialization and providing access to others require separate prior written permission.** Before installing, read the [examples and permission process](COMMERCIAL.md) and Sections 7–8 on termination and liability.
+
 ## Try it with fictional data
 
 Use Python 3.12 or 3.13 in the repository root.
@@ -24,4 +27,8 @@ Configure your own providers in **API及密钥**. Online features can transmit p
 
 The source edition stores data separately from packaged editions. Keep full account archives private, including any saved credentials. Keep the original login password to restore a backup. The working database is not encrypted as a whole. Linux supports session-only credentials. Native macOS behavior still needs device testing. No OS installers or speech models are included.
 
-[Third-party notices](THIRD_PARTY.md) · Original code license pending.
+## License and policies
+
+[Bilingual license](LICENSE) · [Team and commercial use](COMMERCIAL.md) · [Third-party notices](THIRD_PARTY.md) · [Data handling](PRIVACY.md) · [Names and marks](TRADEMARK.md)
+
+The project uses a custom source-available license outside the OSI Open Source Definition. Third-party components retain their own licenses.
