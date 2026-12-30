@@ -1,0 +1,6 @@
+certifi==2026.11.20
+huey==3.5.5
+mail-parser-reply==1.36
+pycryptodomex==3.24.2
+pypdf==7.4.2
+uuid6==2025.0.1
