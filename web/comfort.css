@@ -1,0 +1,83 @@
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+#layout{--navWidth:var(--left,clamp(210px,16vw,275px));--railDefault:clamp(270px,21vw,355px)}
+#layout.wide{--railDefault:460px}
+#layout nav{width:var(--navWidth)}
+#layout aside{width:var(--right,var(--railDefault));flex-shrink:0;min-width:0}
+@media(min-width:1091px){
+ #layout aside,#layout.wide aside{position:relative;inset:auto;box-shadow:none;max-width:calc(100vw - var(--navWidth) - 420px)}
+}
+@media(max-width:1090px){#layout aside{max-width:94vw}#layout nav{max-width:calc(100vw - 330px)}}
+.grip{z-index:4;cursor:col-resize;touch-action:none;width:10px;flex-shrink:0;user-select:none;outline:none}
+#leftGrip{position:relative;margin:0 -5px}
+#rightGrip{position:absolute;top:0;bottom:0;left:-5px}
+.grip:after{content:"";position:absolute;inset:0 4px;border-radius:3px;transition:background .12s}
+.grip:is(:hover,:active,:focus-visible):after{background:var(--green)}
+.dragging,.dragging *{cursor:col-resize!important;user-select:none}
+.dragging iframe{pointer-events:none}
+#layout main,#studio{container-type:inline-size}
+#detail,.taskrow,#trace .card,#railTitle,#detail .row>*,.taskrow>*{min-width:0;overflow-wrap:anywhere}
+#railTitle{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#detail :is(textarea,select,input),#trace select,#options select{max-width:100%}
+#sessions button .clip{min-width:0}
+nav .brand{gap:7px;white-space:nowrap;font-size:16px}
+nav .brand svg{flex:none}
+nav .identity strong{color:white}
+#accountDock{flex:none;position:sticky;bottom:0;z-index:3;background:inherit;border-top:1px solid var(--line);padding-top:6px;margin-top:6px}
+#accountMenu{position:absolute;inset:auto 0 calc(100% + 5px);border-radius:17px;border:1px solid var(--line);padding:7px;
+ background:color-mix(in srgb,var(--card) 90%,transparent);backdrop-filter:blur(22px) saturate(140%);box-shadow:0 10px 38px #0002;max-height:calc(100dvh - 96px);overflow:auto}
+#accountMenu .identity{padding:8px 10px 12px}
+#accountMenu button{border-radius:10px;font-size:13px;padding:9px;gap:9px;white-space:nowrap}
+#accountMenu i{display:inline-flex}
+#accountMenu svg{width:17px;height:17px}
+#accountMenu hr{margin:5px 7px;border:0;border-top:1px solid var(--line)}
+#accountMenu [data-a=logout]{color:light-dark(#c42836,#ff7779)}
+#accountMenu [data-a=logout]:hover{background:#ee444416}
+#keyflag{margin-left:auto;font-size:10px;color:var(--green)}
+#identity{padding:6px 5px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;flex-direction:column;min-width:92px;border:1px solid var(--line);padding:10px}
+.swatch.selected{border-color:var(--green);color:var(--green)}
+.swatch i{height:64px;width:100%;border-radius:6px;border:1px solid var(--line);background:linear-gradient(90deg,#eaedf1 28%,#fff 28%)}
+.dark i{background:linear-gradient(90deg,#282b32 28%,#151619 28%)}
+.system i{background:linear-gradient(115deg,#fff 50%,#191b21 50%)}
+#contactQuery{max-width:350px;flex:1 1 230px;margin:0;padding:8px 13px;border-radius:12px}
+#listRole,#listFile{display:block;width:100%;border:1px solid var(--line);margin:6px 0 15px}
+.samples>div{padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+#inside .sticky{bottom:8px;backdrop-filter:blur(12px)}
+#inside .leadrow:has(input:checked){background:color-mix(in srgb,var(--green) 8%,transparent)}
+@container(max-width:700px){
+ #modeTag{display:none}
+ main header{padding:0 8px;gap:4px}
+ main header button{padding:5px;font-size:12px}
+ #dock,#feed,#inside{width:calc(100% - 22px)}
+ .leadrow,.ticket,footer{flex-wrap:wrap;gap:6px}
+ .leadrow .leadname{min-width:55%}
+ .leadrow .addrcell{width:100%;padding-left:26px}
+ .metricset{grid-template-columns:1fr 1fr}
+ #options{gap:4px}#options select{padding:4px 6px}
+ .report{padding:8px}
+}
+@media(max-width:760px){
+ #leftGrip{display:none}
+ #layout nav{width:min(280px,90vw);max-width:90vw}
+ #layout aside{max-width:94vw}
+}
+@media(max-height:600px){#sessions{min-height:40px}nav .brand{height:42px}}
+@supports not (color:light-dark(black,white)){body:before{content:"请更新 Chrome 或 Edge 以支持主题切换"}}
+
+#dock{position:relative;padding-bottom:14px}
+#jumpLatest{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%);border:1px solid var(--line);border-radius:18px;padding:5px 14px;background:var(--card);box-shadow:0 2px 14px #0002;z-index:2}
+#jumpLatest:hover{background:var(--hover)}
+#accountMenu .clip{min-width:0}
+#layout nav{container-type:inline-size}
+@container(max-width:204px){.brand span,#keyflag{display:none}nav .brand{font-size:15px}}
+
+.trialPref{gap:12px;min-height:40px}
+.trialPref span{color:var(--muted);font-size:14px}
+.trialPref button.trialSwitch{position:relative;display:block;flex:0 0 46px;width:46px;min-width:46px;height:25px;min-height:25px;border-radius:999px;border:0;background:var(--muted);padding:0;cursor:pointer;box-sizing:border-box}
+.trialPref button.trialSwitch::before{position:absolute;content:"";top:50%;left:4px;transform:translateY(-50%);width:17px;height:17px;border-radius:50%;background:light-dark(#fff,#121516);transition:left .16s ease}
+.trialPref button.trialSwitch[aria-checked="true"]{background:var(--green)}
+.trialPref button.trialSwitch[aria-checked="true"]::before{left:calc(100% - 21px)}
+.trialSwitch:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.trialPref button.trialSwitch::before{transition:none}}

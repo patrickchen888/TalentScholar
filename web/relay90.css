@@ -1,0 +1,21 @@
+#mainName90{display:block;min-width:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.relay90,.prefs90{overflow-wrap:anywhere}
+.relay90 .top90{margin-bottom:15px}
+.relay90 .band90{background:var(--card);padding:14px 16px;border:1px solid var(--line);border-radius:14px}
+.flag90{display:inline-block;font-size:12px;border-radius:20px;padding:2px 10px;color:var(--muted);background:var(--hover)}
+.green90{background:color-mix(in srgb,var(--green) 12%,transparent);color:var(--green)}
+.tabs90{margin:18px 0 4px}
+.item90{display:flex;align-items:center;flex-wrap:wrap;gap:14px;border-bottom:1px solid var(--line);padding:16px 4px}
+.item90>div:first-child{flex:1;min-width:min(300px,100%)}
+.item90 p{margin:5px 0}
+.item90 b{font-size:14px}
+.pager90{justify-content:center;margin:20px 0}
+.prefs90{display:grid;gap:12px;min-width:0}
+.prefs90 .card{display:grid;gap:10px;margin:0;min-width:0}
+.prefs90 p{margin:0}
+.prefs90 select{max-width:100%;min-width:0}
+.prefs90 label:not(.row){display:grid;gap:5px;min-width:0}
+.prefs90 .row select{flex:1}
+.prefs90 input:not([type=checkbox]),.prefs90 textarea,.prefs90 select{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px;width:100%}
+#relayCount90{color:var(--green)}
+@media(max-width:720px){.relay90 .row,.prefs90 .row{flex-wrap:wrap}.relay90 .grow{display:none}}

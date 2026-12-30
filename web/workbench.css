@@ -1,0 +1,76 @@
+/* Local Tabulator layout. See docs/TABULATOR-LICENSE.md for upstream license. */
+#studio #inside:has(> .contactTop82){width:calc(100% - 36px);margin:0 auto;padding:16px 0;display:grid;grid-template-columns:minmax(0,1fr);gap:11px}
+#studio #inside:has(#hits > #grid){height:100%;grid-template-rows:auto auto minmax(245px,1fr) auto}
+#inside:has(.contactTop82) #hits{min-width:0;min-height:0}
+#inside .contactTop82,#inside .contactTools82,.contactScope82{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#inside .contactTop82{justify-content:space-between;gap:10px 18px}
+.contactTools82{margin-left:auto}
+#inside .contactTop82 #contactQuery{min-width:min(230px,100%);max-width:350px;flex:1 1 245px;margin:0;height:40px}
+#inside .contactTop82+.wbar{padding:0;gap:8px}
+#inside .contactScope82{gap:2px;flex-wrap:nowrap;padding:2px;border-radius:10px;border:1px solid var(--line);background:var(--card)}
+#inside .contactScope82 button{white-space:nowrap;padding:4px 10px;border-radius:8px}
+#inside:has(.contactTop82)>.sticky{margin:0;padding:11px 14px;flex-wrap:wrap}
+#inside:has(#grid)>.sticky{position:static}
+@container(max-width:825px){
+ #studio #inside:has(> .contactTop82){width:calc(100% - 24px);gap:8px;padding:10px 0}
+ #inside .contactTop82 #contactQuery{flex-basis:100%;max-width:none}
+ #inside .contactTools82{margin-left:0;gap:5px}
+ #inside .contactTop82+.wbar{gap:5px}
+}
+#inside:has(#hits) .deskhead{margin-bottom:16px}
+#inside:has(#hits) .deskbar{margin:9px 0}
+.wbar{padding:8px 0;gap:8px;flex-wrap:wrap}
+.wbar select,#panel #wChosen,#panel #paperKind,#panel #paperRole{background:var(--card);border:1px solid var(--line);font-size:13px;max-width:100%}
+#panel :is(#wChosen,#paperKind,#paperRole){display:block;margin:6px 0 14px;width:100%;padding:10px}
+.segment{display:flex;gap:3px;background:var(--card);border-radius:11px;padding:3px;border:1px solid var(--line)}
+.segment .mini{color:var(--muted);padding:5px 12px}
+.segment .on{color:var(--txt);background:var(--hover);box-shadow:0 1px 3px #0001}
+.wcount{margin:4px 0 9px}
+.tabulator{overflow:hidden;position:relative;font-size:13px;transform:translateZ(0);text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:12px;max-width:100%;color:var(--txt)}
+.tabulator-header{position:relative;overflow:hidden;white-space:nowrap;background:var(--card);font-weight:550;font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);user-select:none}
+.tabulator-header-contents{position:relative;overflow:hidden}
+.tabulator-headers{display:inline-block}
+.tabulator-col{display:inline-flex;position:relative;flex-direction:column;vertical-align:bottom;overflow:hidden;border-right:1px solid var(--line);background:var(--card)}
+.tabulator-col-content{position:relative;padding:11px 10px}
+.tabulator-col-title-holder{position:relative}
+.tabulator-col-title{width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tabulator-sortable{cursor:pointer}
+.tabulator-sortable .tabulator-col-title{padding-right:15px}
+.tabulator-col-sorter{display:flex;position:absolute;right:1px;top:0;bottom:0;align-items:center}
+.tabulator-arrow:before{content:"↕";opacity:.45}
+[aria-sort=ascending] .tabulator-arrow:before,[aria-sort=asc] .tabulator-arrow:before{content:"↑";color:var(--green);opacity:1}
+[aria-sort=descending] .tabulator-arrow:before,[aria-sort=desc] .tabulator-arrow:before{content:"↓";color:var(--green);opacity:1}
+.tabulator-tableholder{position:relative;overflow:auto;white-space:nowrap;width:100%;overscroll-behavior:contain}
+.tabulator-table{display:inline-block;vertical-align:top;white-space:nowrap;overflow:visible}
+.tabulator-row{position:relative;border-bottom:1px solid var(--line);min-height:43px;white-space:nowrap}
+.tabulator-row:hover,.tabulator-sortable:hover{background:var(--hover)}
+.tabulator-row:has(input:checked),.personTile:has(input:checked){background:color-mix(in srgb,var(--green) 10%,var(--bg))}
+.tabulator-cell{position:relative;display:inline-block;vertical-align:middle;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:9px 10px;line-height:24px}
+.tabulator-col-resize-handle{position:relative;display:inline-block;width:6px;margin:0 -3px;z-index:11;vertical-align:middle;cursor:ew-resize}
+.tabulator-col-resize-handle:hover{background:color-mix(in srgb,var(--green) 45%,transparent)}
+.tabulator-col.tabulator-moving{position:absolute;opacity:.9;pointer-events:none;z-index:20;box-shadow:0 4px 14px #0003}
+.tabulator-col-placeholder{border:1px dashed var(--green)}
+.tabulator-block-select{user-select:none}
+.tabulator-cell button{max-width:100%;line-height:22px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 2px}
+.gridName{font-weight:600}.gridMail{color:var(--blue)}
+.gridName:hover,.gridMail:hover{text-decoration:underline}
+.st-new{--st:var(--muted)}.st-ready{--st:var(--blue)}.st-sent{--st:light-dark(#7356bc,#bca9ff)}
+.st-talk{--st:var(--green)}.st-referred{--st:light-dark(#0d738c,#6ed8f8)}.st-hold{--st:light-dark(#8b5409,#efc183)}.st-closed{--st:var(--muted)}
+.tabulator-cell .stageBtn{padding:1px 9px;font-size:12px;color:var(--st);background:color-mix(in srgb,var(--st) 11%,transparent);border-radius:12px}
+.lanes{margin-top:14px;display:flex;align-items:flex-start;gap:12px;overflow-x:auto;min-height:270px;padding-bottom:14px}
+.lane{flex:0 0 236px;border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--st) 4%,var(--bg));padding:10px;min-height:230px;max-height:56vh;overflow:auto}
+.lane h3{display:flex;align-items:center;gap:8px;margin:3px 4px 14px;font-size:13px;font-weight:600}
+.lane h3 i{background:var(--st);width:8px;height:8px;border-radius:50%}
+.lane h3 small{margin-left:auto;color:var(--st)}
+.personTile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:8px;cursor:grab;overflow-wrap:anywhere;box-shadow:0 2px 6px #0001}
+.personTile:hover{border-color:var(--st)}
+.tileName{padding:0;max-width:78%;overflow-wrap:anywhere}
+.personTile p{font-size:12px;color:var(--blue);margin:6px 0 0}
+.personTile .pill{margin-top:7px}
+.wEvent{border-left:2px solid var(--line);padding:4px 12px;margin:12px 0;overflow-wrap:anywhere}
+#panel .paperPick{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}
+#panel{overflow-wrap:anywhere}
+@container(max-width:760px){#studio:has(#grid,#hits .lanes) #inside{width:calc(100% - 24px)}.wbar{gap:5px}.wbar .grow{display:none}}
+
+
+#followCount{color:var(--green)}

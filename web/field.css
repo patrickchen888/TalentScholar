@@ -1,0 +1,39 @@
+/* Evidence and task progress */
+.stage80,.work80,.candidates80,.bio80,.review80{border:1px solid var(--line);border-radius:15px;background:var(--card);padding:15px 17px;margin:12px 0;min-width:0;overflow-wrap:anywhere}
+.stage80 strong,.candidates80>.row b,.bio80 h3{color:var(--green);font-weight:600}
+.stage80 progress{width:100%;height:6px;margin-top:9px;accent-color:var(--green)}
+.sources80,.works80,.stats80{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+.sources80 span{background:var(--hover);border-radius:20px;padding:4px 9px;font-size:12px}
+.stats80>div{flex:1 1 64px;border-left:2px solid var(--line);padding-left:10px}
+.stats80 b,.stats80 small,.line80 small,.work80 small{display:block}
+.stats80 b{font-size:17px;font-variant-numeric:tabular-nums}
+.works80 .work80{flex:1 1 245px;margin:0}
+.work80>.row{margin:6px 0;flex-wrap:wrap}
+.work80>p,.bio80>p{font-size:13px;margin:7px 0}
+.work80>small{line-height:1.6}
+.line80{display:grid;grid-template-columns:18px minmax(0,1fr) minmax(0,1.35fr);align-items:center;gap:6px 12px;padding:14px 0;border-top:1px solid var(--line)}
+.line80:first-of-type{margin-top:8px}
+.line80:last-child{padding-bottom:0}
+.line80 input{width:16px;accent-color:var(--green)}
+.line80 .person80{display:block;text-align:left;white-space:normal;padding:3px;overflow-wrap:anywhere}
+.line80 .person80 b{font-size:15px}
+.line80 .basis80{grid-column:2/-1;font-size:13px}
+.line80 small{margin-top:4px}
+.line80 .addr80{font-size:14px;overflow-wrap:anywhere}
+.review80 summary{font-size:13px;color:var(--muted);cursor:pointer}
+.review80 .row{margin-top:7px}
+.avatar80{display:grid;place-items:center;width:42px;height:42px;background:color-mix(in srgb,var(--green) 17%,transparent);border-radius:50%;color:var(--green);font-size:20px}
+.bio80 h2,.bio80 h3{margin:7px 0}
+#trace .stage80{padding:12px}
+#trace .stats80>div{flex-basis:40%}
+#trace .stats80 b{font-size:14px}
+#mic80 svg{width:18px;height:18px}
+#box footer{flex-wrap:wrap}
+@media(max-width:660px){.line80{grid-template-columns:18px minmax(0,1fr)}.line80 .addr80{grid-column:2}.candidates80{padding:12px}.stage80 .stats80>div{flex-basis:41%}}
+.prose80{font-size:15px;line-height:1.75;overflow-wrap:anywhere}
+.prose80 p{margin:10px 0}
+.prose80 code{background:var(--hover);border-radius:6px;padding:2px 5px}
+.prose80 .grid80{overflow:auto;margin:16px 0;border:1px solid var(--line);border-radius:12px}
+.prose80 table{width:100%;border-collapse:collapse;table-layout:auto;min-width:0}
+.prose80 th,.prose80 td{white-space:normal;padding:10px 12px;min-width:105px;text-align:left;border-bottom:1px solid var(--line);font-size:14px;position:static}
+.prose80 th{background:var(--card);color:var(--muted)}
